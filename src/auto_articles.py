@@ -3880,7 +3880,7 @@ AUTO_META['fiche-oiseaux-du-jardin-a-imprimer/'] = ('🖨️', 'sable')
 g("fiche-oiseaux-du-jardin-a-imprimer/",
   "Fiche oiseaux du jardin à imprimer : 20 espèces (PDF gratuit)",
   "Fiche des oiseaux du jardin à imprimer",
-  "Fiche gratuite à imprimer pour reconnaître les 20 oiseaux les plus courants du jardin, avec une feuille de comptage. PDF sans inscription, maison ou école.",
+  "Fiche gratuite à imprimer pour reconnaître les 20 oiseaux les plus courants du jardin, avec une feuille de comptage. PDF sans inscription, pour la maison ou l'école.",
   """
 <p>Voici une fiche gratuite à imprimer pour reconnaître les 20 oiseaux que l'on voit le plus souvent au jardin, du moineau au pic épeiche. Elle tient sur une page, avec pour chaque espèce sa taille et les deux ou trois détails qui permettent de la reconnaître. Une deuxième page sert de feuille de comptage.</p>
 <p><a class="btn" href="{R}assets/fiche-oiseaux-du-jardin.pdf" download>Télécharger la fiche (PDF, 2 pages)</a></p>
@@ -3911,7 +3911,7 @@ AUTO_META['heron-cendre/'] = ('🐦', 'ciel')
 g("heron-cendre/",
   "Héron cendré au jardin : le reconnaître et protéger son bassin",
   "Héron cendré dans le jardin : le reconnaître et protéger les poissons du bassin",
-  "Un héron cendré vide votre bassin ? Comment le reconnaître, pourquoi il vient, et les protections efficaces et légales : fils tendus, filet, abris à poissons.",
+  "Un héron cendré vide votre bassin ? Comment le reconnaître, pourquoi il vient, et les protections efficaces et légales : fils tendus, filet, abris pour les poissons.",
   """
 <p><strong>En bref</strong> : le héron cendré est le grand oiseau gris de 90 à 98 cm qui se poste au bord des bassins pour pêcher les poissons. C'est une espèce protégée : on ne peut ni le blesser ni le piéger, mais on peut protéger son bassin. D'après la Station ornithologique suisse, deux fils tendus à 20 cm et 35 cm au-dessus du sol tout autour du bassin l'empêchent de pêcher, alors que les épouvantails ne l'effraient que temporairement.</p>
 <p>Si vous découvrez un matin un grand oiseau gris immobile au bord de votre bassin, et que vos poissons rouges disparaissent les uns après les autres, le coupable est presque toujours le héron cendré. Il ne vient pas par hasard : un bassin peu profond rempli de poissons bien visibles est pour lui un garde-manger facile. Voici comment le reconnaître, et comment le dissuader sans lui faire de mal.</p>
