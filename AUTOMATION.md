@@ -1,3 +1,5 @@
+DÉCISION DE JEREMY DU 17 DÉC 2026 (10h27, PRIORITAIRE sur tout ce qui suit) : AUCUNE publication sur ce site. Jeremy se concentre uniquement sur CVLibre et Qui offre à qui ; le site reste en ligne tel quel.
+
 RÉOUVERTURE DU 7 DÉC 2026 (Jeremy, PRIORITAIRE sur tout ce qui suit) : le site avait été fermé le matin du 7 déc puis rouvert à 12h37, car c'est le meilleur site d'affiliation (53 visiteurs Google et 33 clics Amazon sur 30 jours). Hoplien, Adresse temporaire, Encarto et CVLibre sont FERMÉS : aucun lien vers eux, aucun script Encarto. Sites frères ouverts (tous rouverts le 7 déc) : Vieillir chez soi, Ma liste bébé, Ma liste mariage et Qui offre à qui (pied de page, et l'assistant cadeaux https://qui-offre-a-qui.fr/trouver-un-cadeau/?src=oiseaux quand on parle d'un cadeau). Rythme : 1 page par jour du lundi au samedi (tâche de publication de 9h30), le dimanche contrôles.
 
 # Les oiseaux du jardin (https://lesoiseauxdujardin.fr)
