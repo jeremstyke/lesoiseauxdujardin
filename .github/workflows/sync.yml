@@ -22,7 +22,7 @@ jobs:
           python3 src/build.py
           rm -rf src/__pycache__
           # 28 déc 2026 : le site a déménagé sur JDJWeb, chaque page renvoie vers la même page là-bas
-          python3 /tmp/old/.work/jdjweb/guides.py redirect docs lesoiseauxdujardin
+          JDJ_HOST=https://jdjweb.app JDJ_PREFIX= python3 /tmp/old/.work/jdjweb/guides.py redirect docs lesoiseauxdujardin
           printf '__pycache__/\n' > .gitignore
       - name: Publier
         run: |
